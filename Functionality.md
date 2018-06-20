@@ -22,7 +22,7 @@ The following functionality will be implemented soon:
 4. Allow to image range as multiple exposures (to be able to print 2 files with different exposures at the same time (user would have to supply a image with the 2 models and one with only 1)
 5. Using the Gerber-to-photon interpreter tool from @Reonarudo  (internally or externally)   
 
-## Recent screenshot
+## Recent screenshots
 ![Screenshot of PhotonViewer](https://github.com/NardJ/PhotonFileUtils/blob/master/Screenshot1.png "June 18, 2018")
 
 ![Screenshot of PhotonViewer](https://github.com/NardJ/PhotonFileUtils/blob/master/Screenshot2.png "June 18, 2018")
