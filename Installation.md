@@ -22,4 +22,4 @@ __or__ install Anaconda 3.6 https://www.anaconda.com/download/
 
 In the near future (approaching version 1.0), I will make a windows executables and a linux package available..
 How to help with the development
-
+ 
